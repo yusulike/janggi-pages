@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>숲속 정자 장기 — 오프라인 AI 전통 장기</title>
+  <meta name="description" content="회원가입 없이 오프라인으로 즐기는 전통 장기. 5명의 전통 AI 상대, 마상 배치 선택, 기보 복기 모드를 지원합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #13221a;
+      --bg-2: #1f3b2c;
+      --card: rgba(255, 250, 238, 0.06);
+      --border: rgba(238, 212, 152, 0.24);
+      --ink: #fcf6e8;
+      --muted: #cedbd1;
+      --gold: #eed498;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans KR", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(155deg, var(--bg), var(--bg-2));
+      color: var(--ink);
+      min-height: 100vh;
+      word-break: keep-all;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { text-align: center; margin-bottom: 44px; }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 250, 238, 0.07);
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: "Noto Serif KR", serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin: 0 auto 24px; max-width: 560px; }
+    .cta { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      background: rgba(255, 250, 238, 0.08);
+    }
+    .btn.primary { background: var(--gold); color: #16261d; border-color: var(--gold); }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 40px 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 { font-size: 1.05rem; margin: 0 0 8px; color: var(--gold); }
+    .card p { margin: 0; font-size: 0.94rem; color: var(--muted); }
+    .gallery-title {
+      font-family: "Noto Serif KR", serif;
+      text-align: center;
+      font-size: 1.5rem;
+      margin: 48px 0 20px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    figure { margin: 0; text-align: center; }
+    figure img {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      display: block;
+    }
+    figcaption { margin-top: 8px; font-size: 0.88rem; color: var(--muted); }
+    .privacy-box {
+      margin-top: 44px;
+      padding: 20px 24px;
+      border-radius: 14px;
+      background: rgba(0, 0, 0, 0.2);
+      border: 1px solid var(--border);
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">산중 정자 · 전통 장기</div>
+      <h1>숲속 정자 장기</h1>
+      <p class="subtitle">회원가입이나 로그인 없이 오프라인으로 즐기는 전통 장기. 5명의 전통 AI 상대와 대국하고 지난 기보를 한 수씩 복기해 보세요.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.windyflow.janggi" target="_blank" rel="noopener">Google Play에서 받기</a>
+        <a class="btn" href="privacy.html">개인정보처리방침</a>
+      </div>
+    </header>
+
+    <section class="features">
+      <div class="card">
+        <h2>오프라인 AI 대국</h2>
+        <p>네트워크 연결 없이 기기 안에서 동작하는 장기 엔진으로 언제 어디서나 가볍게 한 판 둘 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h2>5인 전통 상대</h2>
+        <p>동자승부터 신선까지 단계별 상대가 준비되어 있으며, 승리해 다음 상대를 해금하고 대국 기세를 5단계로 조절할 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h2>마상 배치와 진영 선택</h2>
+        <p>초와 한을 자유롭게 선택하고 안상, 왼상, 오른상, 바깥상 배치를 직접 골라 대국을 시작할 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h2>2인 대국과 편의 기능</h2>
+        <p>한 기기로 마주 앉아 두는 2인 대국과 무르기, 한수쉼, 수당 시간 제한, 대국 자동 저장 기능을 지원합니다.</p>
+      </div>
+      <div class="card">
+        <h2>전적과 급수 기록</h2>
+        <p>상대별 승패와 승률, 연승, 추정 기력을 한눈에 확인하고 최근 50국의 대국 기록을 기기에 보관합니다.</p>
+      </div>
+      <div class="card">
+        <h2>기보 복기 모드</h2>
+        <p>저장된 대국을 눌러 이전, 다음, 자동 재생, 슬라이더, 판 뒤집기로 한 수씩 다시 살펴볼 수 있습니다.</p>
+      </div>
+    </section>
+
+    <h2 class="gallery-title">화면 미리보기</h2>
+    <section class="gallery">
+      <figure>
+        <img src="store-assets/screenshots/ko/01_menu.png" alt="숲속 정자 장기 메인 화면" loading="lazy" />
+        <figcaption>메인 화면</figcaption>
+      </figure>
+      <figure>
+        <img src="store-assets/screenshots/ko/02_ai_setup.png" alt="5인 전통 AI 상대 선택 화면" loading="lazy" />
+        <figcaption>5인 AI 상대 선택</figcaption>
+      </figure>
+      <figure>
+        <img src="store-assets/screenshots/ko/04_game.png" alt="대국 화면" loading="lazy" />
+        <figcaption>전통 장기 대국</figcaption>
+      </figure>
+      <figure>
+        <img src="store-assets/screenshots/ko/06_replay.png" alt="기보 복기 화면" loading="lazy" />
+        <figcaption>기보 복기 모드</figcaption>
+      </figure>
+    </section>
+
+    <div class="privacy-box">
+      <strong>로컬 저장 · 개인정보 안내</strong><br />
+      대국 기록과 기보, 닉네임, 설정은 모두 기기 내부에만 저장되며 개발자 서버로 전송되지 않습니다. 무료 제공을 위해 Google AdMob 광고를 포함합니다. 자세한 내용은 <a href="privacy.html" style="color: var(--gold);">개인정보처리방침</a>에서 확인하실 수 있습니다.
+    </div>
+
+    <footer>
+      <span>© WindyFlow · <code>com.windyflow.janggi</code></span>
+      <span><a href="https://yusulike.github.io/">WindyFlow 앱 목록</a> · <a href="mailto:yusu.kang@gmail.com">yusu.kang@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
